@@ -1,0 +1,21 @@
+PROGRAM multi_proc
+VAR acc
+PROCEDURE c()
+BEGIN
+  acc := acc + 7
+END
+PROCEDURE b()
+BEGIN
+  acc := acc + 3
+  c()
+END
+PROCEDURE a()
+BEGIN
+  acc := acc + 1
+  b()
+END
+BEGIN
+  acc := 0
+  a()
+  WRITELN(acc)
+END.

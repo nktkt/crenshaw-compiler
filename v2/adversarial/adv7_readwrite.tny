@@ -1,0 +1,9 @@
+PROGRAM adv7
+VAR a
+VAR b
+VAR c
+BEGIN
+  READ(a, b, c)
+  WRITELN(a, " ", b, " ", c)
+  WRITELN("sum=", a + b + c)
+END.

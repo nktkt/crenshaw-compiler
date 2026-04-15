@@ -1,0 +1,9 @@
+PROGRAM negative
+VAR x
+VAR y
+BEGIN
+  x := -5
+  y := -(-x)
+  WRITELN(x)
+  WRITELN(y)
+END.

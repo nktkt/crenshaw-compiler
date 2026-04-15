@@ -1,0 +1,7 @@
+PROGRAM demo11
+{ Narrowing: 300 cannot fit in a signed byte; truncates to 44 }
+VAR b : BYTE
+BEGIN
+  b := 300
+  WRITELN(b)
+END.

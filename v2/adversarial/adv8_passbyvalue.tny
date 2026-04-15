@@ -1,0 +1,11 @@
+PROGRAM adv8
+VAR original
+PROCEDURE clobber(x)
+BEGIN
+  x := 99999
+END
+BEGIN
+  original := 42
+  clobber(original)
+  WRITELN(original)
+END.

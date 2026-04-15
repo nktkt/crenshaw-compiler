@@ -1,0 +1,20 @@
+PROGRAM adv2
+VAR i
+VAR sum
+BEGIN
+  i := 1
+  sum := 0
+  IF 1 = 1
+    WHILE i <= 10
+      IF i % 2 = 0
+        sum := sum + i
+      ELSE
+        sum := sum + 0
+      ENDIF
+      i := i + 1
+    ENDWHILE
+  ELSE
+    sum := -1
+  ENDIF
+  WRITELN(sum)
+END.

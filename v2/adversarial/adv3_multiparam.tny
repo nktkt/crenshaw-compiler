@@ -1,0 +1,12 @@
+PROGRAM adv3
+VAR result
+PROCEDURE addfour(a, b, c, d)
+BEGIN
+  result := a + b * 10 + c * 100 + d * 1000
+END
+BEGIN
+  addfour(1, 2, 3, 4)
+  WRITELN(result)
+  addfour(9, 8, 7, 6)
+  WRITELN(result)
+END.

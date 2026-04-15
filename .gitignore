@@ -1,0 +1,26 @@
+# Free Pascal build artifacts
+*.o
+*.ppu
+*.a
+*.rsj
+*.rst
+*.compiled
+
+# v1 compiled executables (each .pas compiles to a same-named binary)
+cradle
+expression
+interpreter
+control
+boolean
+kiss
+tiny
+
+# v2 compiled executable
+v2/tiny2
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*~

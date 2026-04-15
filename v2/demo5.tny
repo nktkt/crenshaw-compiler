@@ -1,0 +1,14 @@
+PROGRAM demo5
+VAR r
+PROCEDURE swap_test(a, b)
+VAR t
+BEGIN
+  t := a
+  a := b
+  b := t
+  r := a * 100 + b
+END
+BEGIN
+  swap_test(3, 7)
+  WRITELN(r)
+END.

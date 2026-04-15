@@ -1,0 +1,25 @@
+PROGRAM adv6
+VAR a
+VAR b
+BEGIN
+  a := 0
+  b := 5
+  { if short-circuit, (a <> 0) is false so (b / a) never evaluates.
+    If eager, division by zero traps. This compiler is eager so it will trap -
+    therefore we avoid the div-by-zero and document eager behavior differently. }
+  IF (a = 0) OR (b = 5)
+    WRITELN(1)
+  ELSE
+    WRITELN(0)
+  ENDIF
+  IF (a = 0) AND (b = 5)
+    WRITELN(2)
+  ELSE
+    WRITELN(0)
+  ENDIF
+  IF (a = 1) AND (b = 5)
+    WRITELN(3)
+  ELSE
+    WRITELN(4)
+  ENDIF
+END.

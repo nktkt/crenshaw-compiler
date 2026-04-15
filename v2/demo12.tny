@@ -1,0 +1,8 @@
+PROGRAM demo12
+{ CHAR arithmetic: 'A' + 5 = 'F' }
+VAR c : CHAR
+BEGIN
+  c := 65 + 5
+  WRITECH(c)
+  WRITELN
+END.

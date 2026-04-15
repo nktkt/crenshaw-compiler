@@ -1,0 +1,6 @@
+PROGRAM logical
+VAR r
+BEGIN
+  r := (1 = 1) AND (2 <> 3) OR (4 > 5)
+  WRITELN(r)
+END.

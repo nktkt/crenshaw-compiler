@@ -1,0 +1,12 @@
+PROGRAM sum_odd
+VAR sum
+VAR i
+BEGIN
+  sum := 0
+  i := 1
+  WHILE i <= 99
+    sum := sum + i
+    i := i + 2
+  ENDWHILE
+  WRITELN(sum)
+END.

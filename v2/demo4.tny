@@ -1,0 +1,13 @@
+PROGRAM demo4 { this is a comment }
+VAR a
+VAR b
+BEGIN
+  a := 10
+  b := 20
+  { comparing }
+  IF (a <= b) AND (a <> b)
+    WRITELN(1)
+  ELSE
+    WRITELN(0)
+  ENDIF
+END.

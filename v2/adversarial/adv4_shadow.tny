@@ -1,0 +1,13 @@
+PROGRAM adv4
+VAR x
+PROCEDURE mutate(y)
+VAR x
+BEGIN
+  x := 100
+  x := x + y
+END
+BEGIN
+  x := 5
+  mutate(7)
+  WRITELN(x)
+END.

@@ -1,0 +1,8 @@
+PROGRAM demo10
+{ Type promotion: BYTE + LONG => LONG, stored into WORD }
+VAR b : BYTE := 100
+VAR w : WORD
+BEGIN
+  w := b + 1000
+  WRITELN(w)
+END.

@@ -1,0 +1,14 @@
+PROGRAM power
+VAR base
+VAR exp
+VAR result
+BEGIN
+  base := 2
+  exp := 10
+  result := 1
+  WHILE exp > 0
+    result := result * base
+    exp := exp - 1
+  ENDWHILE
+  WRITELN(result)
+END.

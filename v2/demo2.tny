@@ -1,0 +1,14 @@
+PROGRAM demo2
+VAR n
+VAR sum
+VAR i
+BEGIN
+  READ(n)
+  sum := 0
+  i := 1
+  WHILE i <= n
+    sum := sum + i
+    i := i + 1
+  ENDWHILE
+  WRITELN(sum)
+END.

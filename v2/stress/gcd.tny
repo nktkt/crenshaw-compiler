@@ -1,0 +1,15 @@
+PROGRAM gcd
+VAR a
+VAR b
+BEGIN
+  a := 84
+  b := 60
+  WHILE a <> b
+    IF a > b
+      a := a - b
+    ELSE
+      b := b - a
+    ENDIF
+  ENDWHILE
+  WRITELN(a)
+END.

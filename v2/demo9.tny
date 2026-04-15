@@ -1,0 +1,11 @@
+PROGRAM demo9
+{ Short-circuit: would divide by zero without it }
+VAR x : LONG
+BEGIN
+  READ(x)
+  IF (x <> 0) AND (100 / x > 5)
+    WRITELN(1)
+  ELSE
+    WRITELN(0)
+  ENDIF
+END.

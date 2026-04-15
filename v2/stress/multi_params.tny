@@ -1,0 +1,10 @@
+PROGRAM multi_params
+VAR total
+PROCEDURE addfive(a, b, c, d, e)
+BEGIN
+  total := a + b + c + d + e
+END
+BEGIN
+  addfive(1, 2, 3, 4, 5)
+  WRITELN(total)
+END.

@@ -1,0 +1,9 @@
+PROGRAM demo7
+VAR c1 : CHAR := 'Z'
+VAR c2 : CHAR := 'a' + 2
+BEGIN
+  WRITECH(c1)
+  WRITELN
+  WRITECH(c2)
+  WRITELN
+END.

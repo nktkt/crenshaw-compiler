@@ -1,0 +1,10 @@
+PROGRAM DEMO
+VAR A
+VAR B
+VAR C
+BEGIN
+A = 5
+B = A + 3
+C = A * B - 1
+WRITE(C)
+END

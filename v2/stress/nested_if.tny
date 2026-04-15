@@ -1,0 +1,36 @@
+PROGRAM nested_if
+VAR n
+VAR out
+BEGIN
+  READ(n)
+  IF n < 4
+    IF n < 2
+      IF n = 0
+        out := 100
+      ELSE
+        out := 200
+      ENDIF
+    ELSE
+      IF n = 2
+        out := 300
+      ELSE
+        out := 400
+      ENDIF
+    ENDIF
+  ELSE
+    IF n < 6
+      IF n = 4
+        out := 500
+      ELSE
+        out := 600
+      ENDIF
+    ELSE
+      IF n = 6
+        out := 700
+      ELSE
+        out := 800
+      ENDIF
+    ENDIF
+  ENDIF
+  WRITELN(out)
+END.

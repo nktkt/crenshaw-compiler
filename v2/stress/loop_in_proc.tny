@@ -1,0 +1,16 @@
+PROGRAM loop_in_proc
+VAR total
+PROCEDURE count_to(n)
+VAR i
+BEGIN
+  i := 1
+  WHILE i <= n
+    total := total + i
+    i := i + 1
+  ENDWHILE
+END
+BEGIN
+  total := 0
+  count_to(5)
+  WRITELN(total)
+END.

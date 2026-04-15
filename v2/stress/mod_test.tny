@@ -1,0 +1,6 @@
+PROGRAM mod_test
+BEGIN
+  WRITELN(100 % 7)
+  WRITELN(100 % 13)
+  WRITELN(17 % 5)
+END.

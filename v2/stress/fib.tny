@@ -1,0 +1,20 @@
+PROGRAM fib
+VAR result
+PROCEDURE fib(n)
+VAR a
+VAR b
+BEGIN
+  IF n <= 1
+    result := n
+  ELSE
+    fib(n - 1)
+    a := result
+    fib(n - 2)
+    b := result
+    result := a + b
+  ENDIF
+END
+BEGIN
+  fib(10)
+  WRITELN(result)
+END.

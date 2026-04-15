@@ -1,0 +1,18 @@
+PROGRAM adv1
+VAR result
+PROCEDURE fib(n)
+VAR saved
+BEGIN
+  IF n <= 1
+    result := n
+  ELSE
+    fib(n - 1)
+    saved := result
+    fib(n - 2)
+    result := result + saved
+  ENDIF
+END
+BEGIN
+  fib(10)
+  WRITELN(result)
+END.

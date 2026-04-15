@@ -1,0 +1,8 @@
+PROGRAM demo6
+VAR c : CHAR
+BEGIN
+  READCH(c)
+  WRITECH(c)
+  WRITELN
+  WRITELN(c)
+END.

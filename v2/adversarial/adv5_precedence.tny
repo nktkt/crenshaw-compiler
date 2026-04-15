@@ -1,0 +1,10 @@
+PROGRAM adv5
+BEGIN
+  WRITELN(20 - 5 - 3)
+  WRITELN(100 - 50 - 25 - 10)
+  WRITELN(2 + 3 * 4)
+  WRITELN((2 + 3) * 4)
+  WRITELN(20 / 5 / 2)
+  WRITELN(-3 + 5)
+  WRITELN(-(3 + 5))
+END.

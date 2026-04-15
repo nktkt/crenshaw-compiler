@@ -1,0 +1,16 @@
+PROGRAM prime
+VAR n
+VAR i
+VAR isprime
+BEGIN
+  n := 17
+  isprime := 1
+  i := 2
+  WHILE i * i <= n
+    IF (n % i) = 0
+      isprime := 0
+    ENDIF
+    i := i + 1
+  ENDWHILE
+  WRITELN(isprime)
+END.

@@ -1,0 +1,15 @@
+PROGRAM local_shadow
+VAR x
+VAR seen
+PROCEDURE inner()
+VAR x
+BEGIN
+  x := 99
+  seen := x
+END
+BEGIN
+  x := 10
+  inner()
+  WRITELN(seen)
+  WRITELN(x)
+END.

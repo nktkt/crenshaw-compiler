@@ -1,0 +1,17 @@
+PROGRAM deep_recursion
+VAR result
+PROCEDURE rsum(n)
+VAR prev
+BEGIN
+  IF n <= 0
+    result := 0
+  ELSE
+    rsum(n - 1)
+    prev := result
+    result := prev + n
+  ENDIF
+END
+BEGIN
+  rsum(20)
+  WRITELN(result)
+END.

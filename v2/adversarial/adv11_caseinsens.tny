@@ -1,0 +1,10 @@
+program adv11
+var X
+begin
+  X := 10
+  if X > 5 then
+    writeln(X)
+  else
+    writeln(0)
+  endif
+end.

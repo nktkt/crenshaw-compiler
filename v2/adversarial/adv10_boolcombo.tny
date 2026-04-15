@@ -1,0 +1,33 @@
+PROGRAM adv10
+VAR a
+VAR b
+VAR c
+BEGIN
+  a := 3
+  b := 5
+  c := 7
+  { (NOT (a = b)) AND ((b < c) OR (a > c))
+    = NOT false AND (true OR false)
+    = true AND true = 1 }
+  IF (NOT (a = b)) AND ((b < c) OR (a > c))
+    WRITELN(1)
+  ELSE
+    WRITELN(0)
+  ENDIF
+  { boundary: a <= a should be true; a < a should be false }
+  IF a <= a
+    WRITELN(11)
+  ELSE
+    WRITELN(99)
+  ENDIF
+  IF a < a
+    WRITELN(99)
+  ELSE
+    WRITELN(22)
+  ENDIF
+  IF a >= a
+    WRITELN(33)
+  ELSE
+    WRITELN(99)
+  ENDIF
+END.

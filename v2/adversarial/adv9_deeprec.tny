@@ -1,0 +1,15 @@
+PROGRAM adv9
+VAR result
+PROCEDURE sumto(n)
+BEGIN
+  IF n <= 0
+    result := 0
+  ELSE
+    sumto(n - 1)
+    result := result + n
+  ENDIF
+END
+BEGIN
+  sumto(100)
+  WRITELN(result)
+END.
